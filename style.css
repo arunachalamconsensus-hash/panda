@@ -1,0 +1,42 @@
+.panda {
+    height: 350px;
+    width: 350px;
+    background-color: white;
+    border-radius: 50%;
+    border: 7px solid black;
+    position: relative;
+    margin: 40px auto;
+}
+
+/* Panda dark patches */
+.eye {
+    width: 90px;
+    height: 120px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 80px;
+}
+
+.eye-left { left: 40px; }
+.eye-right { right: 40px; }
+
+.eyeball {
+    width: 45px;
+    height: 45px;
+    background-color: white;
+    border-radius: 50%;
+    position: absolute;
+    top: 35px;
+    left: 22px;
+}
+
+.nose {
+    width: 40px;
+    height: 30px;
+    background-color: black;
+    border-radius: 50%;
+    position: absolute;
+    top: 210px;
+    left: 155px;
+}
